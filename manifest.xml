@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>counterfeit_press</ID>
+  <Name>地下印钞</Name>
+  <Author>YourName</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>造纸、调墨、印钞与打包的地下假钞生产线。</Description>
+  <GameVersions>
+    <!-- 本机游戏实际报告 0.46D（Application.version，由 globalgamemanagers 的 bundleVersion 决定）。
+         版本判定会先归一化成数字与前缀（0.46D → 0.46）再比，所以这里写 0.46D 与 0.46 等价；
+         游戏升到 1.0.x 后这里会变红，届时重新验证再补一条。 -->
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>MyFirstMod.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

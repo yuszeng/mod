@@ -1,0 +1,254 @@
+# 配置面板文案
+cfg_work_speed_base,基础速度（每天推进的工作量）
+cfg_work_performance_ratio,性能加成除数（越大越弱）
+cfg_work_quality_work_reduction,质量模块降低工作量
+cfg_work_quality_reduction_cap,质量模块最多降低工作量（%）
+cfg_work_performance_yield_enabled,性能模块额外增产（不加料）
+cfg_work_performance_per_bonus_v2,每多100%产出所需性能（%）
+cfg_work_performance_yield_cap_pct_v2,性能增产上限（%，0为不限制）
+cfg_work_paper_rough,再生粗糙纸工作量
+cfg_work_paper_security,防伪水印纸工作量
+cfg_work_paper_polymer,特种防伪纸工作量
+cfg_work_ink_poor_v2,劣质油墨工作量
+cfg_work_ink_normal,普通油墨工作量
+cfg_work_ink_high,高级油墨工作量
+cfg_work_ink_color,变色油墨工作量
+cfg_work_print_poor,劣质假钞工作量
+cfg_work_print_normal,普通假钞工作量
+cfg_work_print_high,高级假钞工作量
+cfg_work_print_top,顶级假钞工作量
+cfg_input_paper_water_ml,每版纸耗水（mL）
+cfg_input_ink_water_ml,每罐墨耗水（mL）
+cfg_input_ink_can_ml_v2,每批油墨产量（mL）
+cfg_input_ink_small_note_ml,小面额每张耗墨（mL）
+cfg_input_ink_large_note_ml_v3,大面额每张耗墨（mL）
+cfg_input_sheets_denom_50_v7,50面额每批耗纸（版）
+cfg_input_sheets_denom_100_v7,100面额每批耗纸（版）
+cfg_input_sheets_denom_500_v7,500面额每批耗纸（版）
+cfg_input_sheets_denom_limited_v7,限定版每批耗纸（版）
+cfg_input_ink_denom_50_ml_v7,50面额每张耗墨（mL）
+cfg_input_ink_denom_100_ml_v7,100面额每张耗墨（mL）
+cfg_input_ink_denom_500_ml_v7,500面额每张耗墨（mL）
+cfg_input_ink_denom_limited_ml_v7,限定版每张耗墨（mL）
+cfg_input_sheet_uses,一版纸的印位总数
+cfg_input_plate_uses_50_v2,50刻版耐久（次）
+cfg_input_plate_uses_100_v2,100刻版耐久（次）
+cfg_input_plate_uses_500_v2,500刻版耐久（次）
+cfg_input_limited_plate_uses_v2,限定版刻版耐久（次）
+cfg_input_units_small,小面额每张占印位
+cfg_input_units_large,大面额每张占印位
+cfg_price_discount_poor_v2,劣质假钞折扣（% 面额）
+cfg_price_discount_normal_v2,普通假钞折扣（% 面额）
+cfg_price_discount_high_v2,高级假钞折扣（% 面额）
+cfg_price_discount_top,顶级假钞折扣（% 面额）
+cfg_price_box_bonus_v2,装盒溢价（%）
+cfg_price_case_bonus_v2,装箱溢价（%）
+cfg_machine_power_paper,造纸机耗电（kJ/天）
+cfg_machine_power_ink,调墨机耗电（kJ/天）
+cfg_machine_power_printer,印钞机基础耗电（kJ/天）
+cfg_upgrade_points_1,Lv1 自动装订需要点数
+cfg_upgrade_points_2,Lv2 自动装箱需要点数
+cfg_upgrade_points_3,Lv3 自动装柜需要点数
+cfg_upgrade_power_1,Lv1 额外耗电（kJ/天）
+cfg_upgrade_power_2,Lv2 额外耗电（kJ/天）
+cfg_upgrade_power_3,Lv3 额外耗电（kJ/天）
+cfg_upgrade_points_common,普通电子元件点数
+cfg_upgrade_points_rare,稀有电子元件点数
+cfg_upgrade_shop_unlock_cost,解锁地下印钞（人脉）费用
+cfg_risk_victor_unlock_cost,维克托人脉解锁费
+cfg_risk_victor_buy_rate_v2,灰手套普通假钞收购价（%）
+cfg_risk_victor_base_budget_v3,灰手套初始携带资金
+cfg_risk_victor_budget_growth_visit,灰手套每次来访资金增量
+cfg_risk_victor_budget_growth_sale_pct,灰手套交易额资金成长率（%）
+cfg_risk_wanted_per_note,每张违禁钞增加通缉值
+cfg_risk_wanted_warn,通缉值警告阈值
+cfg_risk_wanted_stop,通缉值停接阈值
+cfg_risk_limited_drop_rate,限定刻版掉落率（%）
+cfg_recipe_paper_rough_fiber_v2,再生粗糙纸：每批韧棉纤维数量
+cfg_recipe_paper_security_fiber_v2,防伪水印纸：每批韧棉纤维数量
+cfg_recipe_paper_polymer_fiber_v2,特种防伪纸：每批韧棉纤维数量
+cfg_recipe_ink_poor_colorant,劣质油墨：每批梦帽菇数量
+cfg_recipe_ink_normal_colorant,普通油墨：每批梦帽菇数量
+cfg_recipe_ink_high_colorant,高级油墨：每批梦帽菇数量
+cfg_recipe_ink_color_colorant_v2,变色油墨：每批梦帽菇数量
+
+# 机器
+item_machine_paper_maker_name,特种造纸机
+item_machine_paper_maker_desc,把水和韧棉纤维压成整版钞票纸。一版能印 5 张小面额或 1 张大面额。具体每档要几份见下方配方与机器便签。
+item_machine_ink_mixer_name,调墨机
+item_machine_ink_mixer_desc,用水、金属锭和调色原料调出印钞油墨，一次出一罐。具体每档要哪些材料、要几份见下方配方与机器便签。
+item_machine_money_printer_name,假钞印钞机
+item_machine_money_printer_desc,装上刻版、纸和油墨，按品质成批印出假钞。一版纸可印 5 张小面额或 1 张大面额，具体耗墨见下方配方与机器便签。
+item_machine_cash_packer_name,打包机
+item_machine_cash_packer_desc,把散钞压成散叠、捆、盒和提箱，装箱装柜另有溢价。每一档要多少张见下方配方与机器便签。
+
+# 配方摘要（机器描述与便签共用；数量来自 config，改配置后自动跟着变）
+recipe_header_paper,配方（每批 1 版，耗水 {0} mL）：
+recipe_line_paper,· {0}：{1}（{2}）
+recipe_header_ink,配方（每批 1 罐 {0} mL，耗水 {1} mL）：
+recipe_line_ink,· {0}：{1}，金属锭纯度 ≥{2}（{3}）
+recipe_header_print,配方：刻版 + 纸张 + 装墨容器
+recipe_line_print_paper_quality,· 每批产出：小面额 {0} 张 / 大面额 {1} 张（粗糙/水印/特种纸只影响品质上限）
+recipe_line_print_small,· 小面额：50面额 {0}版纸 + {1} mL/张；100面额 {2}版纸 + {3} mL/张
+recipe_line_print_large,· 大面额：500面额 {0}版纸 + {1} mL/张；限定(800) {2}版纸 + {3} mL/张
+recipe_line_print_quality,· 成色 = 纸与油墨中较差的那一档（粗糙纸最高普通，水印纸最高高级，特种纸可出顶级）
+recipe_line_print_autopack,· 自动打包（拖电子元件或电线，各+1点，升到 Lv1/2/3 需 2/3/4 点）：\n  Lv1 捆：{0} 张一捆\n  Lv2 盒：{1} 张一盒\n  Lv3 提箱：{2} 张一提箱（大面额提箱需用 6L 大水壶装墨）
+recipe_header_pack,打包比例（散钞张数 → 成品）：
+recipe_line_pack,· {0}：{1} 张散钞
+recipe_water_any,水质不限
+recipe_water_min,水质 ≥{0}%
+ingot_purity_5,极低
+ingot_purity_6,低
+ingot_purity_7,一般
+ingot_purity_8,高
+ingot_purity_9,极高
+ingot_purity_10,完美
+
+# 纸张
+item_paper_rough_name,再生粗糙纸
+item_paper_rough_desc,灰黄带毛边的回收纸浆，最高只能印出普通假钞。
+item_paper_security_name,防伪水印纸
+item_paper_security_desc,带安全线的偏白纸张，最高可印到高级假钞。
+item_paper_polymer_name,特种防伪纸
+item_paper_polymer_desc,带金色压膜的特种纸，只有它能配变色油墨印出顶级假钞。
+
+# 刻版
+item_plate_name,{0} 面额刻版
+item_plate_desc,刻着 {0} 面额钢印的金属版。普通刻版永不磨损；限定版有耐久，用完需重新找货。
+item_plate_limited_name,限定钞票刻版
+denom_limited,限定
+
+# 油墨
+item_ink_poor_name,劣质油墨
+item_ink_poor_desc,兑了大量溶剂的发灰油墨，只配得上粗糙纸。
+item_ink_normal_name,普通油墨
+item_ink_normal_desc,成色一般的黑墨，适合搭配水印纸走量。
+item_ink_high_name,高级油墨
+item_ink_high_desc,细腻的深色油墨，配合水印纸可印高级假钞。
+item_ink_color_name,变色油墨
+item_ink_color_desc,会随角度变色的油墨，只有特种纸才压得住。
+
+# 假钞
+quality_poor,劣质
+quality_normal,普通
+quality_high,高级
+quality_top,顶级
+item_note_name,{0} 面额假钞（{1}）
+item_note_limited_name,限定钞票（{0}）
+item_note_desc,印着公国储备银行印章的假钞。品质：{0}。
+
+# 机器窗口 / 状态栏
+liquid_ink,油墨
+liquid_ink_poor,劣质油墨
+liquid_ink_normal,普通油墨
+liquid_ink_high,高级油墨
+liquid_ink_color,变色油墨
+mech_label_module,模块
+mech_label_water,水
+mech_label_material,材料
+mech_label_ingot,金属锭
+mech_label_pigment,调色原料
+mech_label_plate,刻版
+mech_label_paper,纸张
+mech_label_ink,油墨
+mech_label_output,产出
+mech_label_ink_output,接墨容器
+mech_label_status,状态
+mech_label_autopack,打包
+status_paper_need,材料不足\n本面额需 {2} 版纸\n现在 {1} 版
+status_pack_need,材料不足\n{1}需要 {3} 版纸\n现在 {2} 版
+status_pack_over_grid,{0}需要 {1} 版纸（超过纸区上限 {2} 版）\n请先印散钞/捆/盒，再用打包机合成
+sam_gao_phone_bye,先这样。有货再打。
+sam_gao_phone_hangup,挂断
+status_waiting_water_material,等待：水 / 材料
+status_waiting_ink,等待：水 / 金属锭 / 调色原料 / 空液体容器
+status_waiting_print,等待：刻版 / 纸 / 墨
+status_waiting_inputs,等待：{0}
+status_waiting_output,已完成：输出区放不下，清空后会开工
+status_waiting_battery,等待：电池（没有电池无法开工）
+status_preview,预计产出：{0}（{1} 天）
+status_preview_batch,当晚产出：{0} ×{1}（共 {2} 天）
+status_preview_ink,当晚产出：{0} {1} mL（共 {2} 天）
+status_water_purity,水质 {0}%
+status_need_purity,水质需 ≥{0}%（当前 {1}%）
+status_need_ingot,金属锭需 ≥{0}（当前 {1}）
+status_need_count,{0} ×{1}（现有 {2}）
+status_need_units,{0}（需 {1} 印位，现有 {2}）
+status_perf_yield,性能增产：+{0}%（不加料）
+status_perf_yield_ml,性能增产：+{0}%（共 {1} mL）
+status_need_ml,{0}需要 {1} mL（现有 {2} mL）
+status_ink_need_container,请放入接墨容器
+status_ink_container_small,这一批要灌 {0} mL，容器只剩 {1} mL，请更换容器
+status_ink_short,油墨不够：需要 {0} mL，容器里只有 {1} mL，请更换容器
+status_working,加工中 {0}/{1}
+status_output_full,已完成：清空输出区后下一夜交付
+
+# 产物档位单选（选定后机器只做这一档，缺什么就写在状态栏里）
+paper_target_rough,粗糙纸
+paper_target_security,水印纸
+paper_target_polymer,特种纸
+ink_target_poor,劣质墨
+ink_target_normal,普通墨
+ink_target_high,高级墨
+ink_target_color,变色墨
+
+# 打包
+item_pack_stack_name,{0} 假钞散叠（{1}）
+item_pack_bundle_name,{0} 假钞一捆（{1}）
+item_pack_box_name,{0} 假钞一盒（{1}）
+item_pack_case_name,{0} 假钞一提箱（{1}）
+item_pack_stack_limited_name,限定钞票散叠（{0}）
+item_pack_bundle_limited_name,限定钞票一捆（{0}）
+item_pack_box_limited_name,限定钞票一盒（{0}）
+item_pack_case_limited_name,限定钞票一提箱（{0}）
+item_pack_desc,{0} 张假钞打包在一起。品质：{1}
+mech_label_pack,假钞
+button_pack,打包
+button_pack_desc,每次只做选中的那一档；散钞可以直接打成散叠 / 捆 / 盒 / 提箱。
+pack_target_note,散钞
+pack_target_stack,散叠
+pack_target_bundle,捆
+pack_target_box,盒
+pack_target_case,提箱
+status_pack_nothing,材料不足：格子里没有能打包的假钞
+status_pack_already_target,目标档位「{0}」：格子里的包装已是这一档或更高，不用再打包
+status_pack_ignore_higher,「{0}」及更高档的包装不会被拆开
+status_pack_preview,本次可合成：{0} ×{1}（已识别 {2} 张散钞）
+status_pack_preview_more,本次可合成：{0} 等共 {1} 个（{2} 组，已识别 {3} 张散钞）
+status_pack_short,还差 {0} 张才能打 1 个{1}（已识别 {2} / {3} 张）
+status_pack_short_shell,有一件包装只装着 {0}/{1} 张散钞：已识别 {2} / {3} 张，补齐后就能打 1 个{4}
+status_pack_split,已识别 {0} 张，但分属不同面额或品质：每种都要单独凑够 {1} 张才能打 1 个{2}
+# 机器便签与指南
+mech_note_paper_name,使用说明：特种造纸机
+mech_note_ink_name,使用说明：调墨机
+mech_note_printer_name,使用说明：印钞机
+mech_note_packer_name,使用说明：打包机
+mech_note_paper,用法：\n1. 电源格放电池\n2. 水槽放任意液体容器（装纯水最好）\n3. 材料区可一次囤好几批料\n4. 状态栏上方选要造的纸（粗糙 / 水印 / 特种）\n5. 每夜自动推进，攒满就出一版纸\n选哪一档就只做哪一档，缺什么状态栏会写出来\n纤维 = 韧棉纤维（水培韧棉产出），档位越高用量越多
+mech_note_ink,用法：\n1. 电源格放电池\n2. 水槽放液体容器（每次耗水见下方配方）\n3. 金属锭区放测过纯度的锭\n4. 色素区只收中等或大号的梦帽菇（小号/食用菇不收）\n5. 接墨槽放任意液体容器。装得下这一批才开工，装不下会提示更换容器\n6. 状态栏上方选档位；性能模块可不加料直接增加油墨产量\n增压器按原版在白天推进一夜，原料在开工时一次扣完并锁住，做完才出货
+mech_note_printer,用法：\n1. 插刻版（普通不耗；限定版有耐久）\n2. 纸区放纸（12×14，最多 42 版）\n3. 油墨槽放已经装了墨的容器。墨不够这一批就不开工，并提示更换容器\n4. 拖电子元件或电线升级自动打包（详见下方配方）\n5. 输出区只出假钞
+mech_note_packer,用法：\n1. 把假钞拖进左侧格子（散钞或任意包装都行，支持高档拆低档）\n2. 在右边选要打包的档位\n3. 点「打包」只做选中的那一档\n4. 每种包装打开都是一张张钞票\n装盒装柜另有溢价
+item_guide_name,地下印钞指南
+item_guide_desc,从废纸到提箱的假钞作坊手册：四台机器的用法与模组改动都在里面。
+# 王尔德人脉（模组项目）
+network_upgrade_group_title,地下印钞
+network_upgrade_shop_title,解锁地下印钞
+network_upgrade_shop_desc,托王尔德牵线搭上博士的暗线：从那以后，博士的柜台上才会摆出特种造纸机、调墨机、印钞机、打包机和各面额刻版。这一步不打开，路子根本不会摆到明面上。
+network_upgrade_victor_title,地下印钞中间人
+network_upgrade_victor_desc,通过王尔德搭上山姆高的线：他会定期来收假钞，量大面额高都吃得下。货款按基础价值的 85% 结算，省去在柜台慢慢议价。
+# 山姆高 NPC 与电话对话
+sam_gao_name,灰手套 · 山姆高
+sam_gao_first_meet,王尔德说你这里有“新印的纸”。别紧张，叫我山姆高就行。我只认成色，不问出处——只要手艺过关，价钱好说。
+sam_gao_first_deal,手艺不错，比市场上那些糊弄人的强多了。以后有货，打 8813 找我。
+item_sam_card_name,灰手套的名片
+item_sam_card_flavor,背面写着号码 8813。双击记进电话簿。
+sam_gao_visit_normal,又见面了。货呢？
+sam_gao_visit_tense,最近巡逻队查得勤，这批货我得压点价，毕竟风险都算在我头上。
+sam_gao_visit_deal,爽快。货我带走了，账面上的事你自己擦干净。
+sam_gao_visit_empty,没备好货就别浪费彼此时间了，下次想好再叫我。
+sam_gao_phone_greet,喂？我是山姆高。有货要出吗？
+sam_gao_phone_call_visit,行，明天一早我第一个过去看货。把货备好，别太张扬。
+sam_gao_phone_cooldown,最近风头紧，过 {0} 天再联系我。
+sam_gao_phone_pending,说好了明天一早过去，把货备好就行。
+sam_gao_phone_check_wanted,目前外面的风声还算可控（当前通缉值：{0}%）。不过别一次出太多。
+sam_gao_phone_bribe,懂规矩。这笔钱我会替你送到该去的地方，风声会小很多。
+sam_gao_phone_refuse,你那边风声太紧了，巡逻队天天在附近转悠，这几天我不会露面。想消灾的话，先拿钱出来打点一下吧。

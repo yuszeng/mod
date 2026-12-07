@@ -1,0 +1,764 @@
+{
+  "id": "guide_counterfeiter",
+  "title": "地下印钞指南",
+  "background": "notebook_manual",
+  "width": 628.0,
+  "height": 804.0,
+  "chrome": [
+    {
+      "type": "button",
+      "id": "close",
+      "x": 297.0,
+      "y": 2.5,
+      "w": 14.0,
+      "h": 15.0,
+      "action": "close",
+      "sprite": "counterfeit_press:paper_btn_close",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "zoom",
+      "x": 273.5,
+      "y": 3.5,
+      "w": 14.0,
+      "h": 15.0,
+      "action": "zoom",
+      "sprite": "counterfeit_press:paper_btn_zoom",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "flip_left",
+      "x": 110.0,
+      "y": 380.0,
+      "w": 16.0,
+      "h": 16.0,
+      "action": "flip_left",
+      "sprite": "counterfeit_press:paper_btn_left",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "flip_right",
+      "x": 192.0,
+      "y": 380.0,
+      "w": 16.0,
+      "h": 16.0,
+      "action": "flip_right",
+      "sprite": "counterfeit_press:paper_btn_right",
+      "locked": true
+    },
+    {
+      "type": "text",
+      "id": "page_indicator",
+      "style": "page_number",
+      "fontSize": 13.0,
+      "align": "center",
+      "valign": "middle",
+      "wrap": false,
+      "action": "page_indicator",
+      "x": 128.0,
+      "y": 374.0,
+      "w": 60.0,
+      "h": 25.0,
+      "locked": true
+    }
+  ],
+  "templates": [],
+  "pages": [
+    {
+      "name": "封面",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 34,
+          "w": 268,
+          "h": 330,
+          "spacing": 10,
+          "align": "center"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 24,
+          "align": "center",
+          "text": "地下印钞指南",
+          "translations": {
+            "en": "The Underground Minting Guide"
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "caption",
+          "fontSize": 10,
+          "align": "center",
+          "color": "#9c3738",
+          "text": "从废纸到提箱的假钞作坊手册",
+          "translations": {
+            "en": "A handbook for the counterfeit workshop, from scrap paper to cases"
+          }
+        },
+        {
+          "type": "image",
+          "flow": "content",
+          "w": 160,
+          "h": 120,
+          "sprite": "counterfeit_press:money_printer",
+          "fit": "fit"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "align": "center",
+          "text": "这不是正经印刷厂的说明书。\n水、韧棉纤维、金属锭、梦帽菇，按档位送进四台机器，出来的是能花、也能把你送进去的纸。\n\n后面按工序写：每台机器的格子放什么、状态栏每一句是什么意思、增压器怎么推进同一批、容器装不下时机器为什么停着。数字以默认配置为准，你在模组设置里改过的话，以机器便签上的配方为准。",
+          "translations": {
+            "en": "This is not a legitimate print-shop manual.\nWater, kotton fiber, metal ingots and dream caps go into four machines and come out as notes you can spend - or get caught with.\n\nThe pages after this one cover every slot, what the status line means, how a turbo booster advances the same batch, and why a container that cannot hold the ink stops the machine. Numbers are the defaults; if you changed them, trust the recipe on the machine note."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "caption",
+          "fontSize": 9,
+          "align": "center",
+          "color": "#616161",
+          "text": "内部资料 · 请勿外传",
+          "translations": {
+            "en": "Internal material - do not circulate"
+          }
+        }
+      ]
+    },
+    {
+      "name": "开工之前",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 22,
+          "spacing": 6,
+          "align": "center"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "开工之前要准备什么",
+          "translations": {
+            "en": "What You Need Before You Start"
+          }
+        },
+        {
+          "type": "image",
+          "x": 36.0,
+          "y": 58.0,
+          "w": 46.0,
+          "h": 46.0,
+          "sprite": "counterfeit_press:paper_maker",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 94.0,
+          "y": 58.0,
+          "w": 46.0,
+          "h": 46.0,
+          "sprite": "counterfeit_press:ink_mixer",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 152.0,
+          "y": 58.0,
+          "w": 57.5,
+          "h": 46.0,
+          "sprite": "counterfeit_press:money_printer",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 222.0,
+          "y": 58.0,
+          "w": 46.0,
+          "h": 46.0,
+          "sprite": "counterfeit_press:cash_packer",
+          "fit": "fit"
+        },
+        {
+          "x": 23,
+          "y": 110.0,
+          "w": 268,
+          "h": 18.0,
+          "text": "造纸机 / 调墨机 / 印钞机 / 打包机",
+          "translations": {
+            "en": "Paper maker / Ink mixer / Money printer / Cash packer"
+          },
+          "style": "caption",
+          "fontSize": 8.0,
+          "align": "center",
+          "color": "#717171"
+        },
+        {
+          "type": "flow",
+          "id": "contentbody",
+          "x": 23,
+          "y": 130.0,
+          "w": 268,
+          "h": 262.0,
+          "spacing": 8,
+          "align": "left"
+        },
+        {
+          "flow": "contentbody",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "四台机器都在博士柜台上，每种只卖一台。印钞机占 4×3 格，另外三台是 3×3，摆下去就不能折。\n\n开工前备齐：电池（每工作一夜扣一次电，没电就停，进度不掉）、一块刻版（决定面额，普通刻版不消耗）、水和韧棉纤维（中/大）、测过纯度的金属锭、梦帽菇（中/大）。\n\n增压器拖到机器上会按原版逻辑在白天推进一夜进度；要两夜才做完的批次会先锁住输入，做完才出货，中途不用再投一次。",
+          "translations": {
+            "en": "All four machines are on Dr. Jackson's counter, one of each. The printer is 4x3 cells, the others are 3x3, and none of them fold.\n\nBefore you start: a battery (one draw per working night; no power means it waits, progress stays), a plate (sets the denomination; a regular plate is never consumed), water, medium/large kotton fiber, assayed ingots and medium/large dream caps.\n\nA turbo booster advances one night of progress during the day as in vanilla. A job that needs two nights locks its inputs and delivers only when it finishes."
+          }
+        },
+        {
+          "flow": "contentbody",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "份数以机器便签上的配方为准。模组设置里改过纤维、耗墨或水质之后，不用翻这本手册对数字。",
+          "translations": {
+            "en": "Trust the recipe printed on the machine note. If you change fiber, ink or water in the mod settings, those numbers win over this book."
+          }
+        }
+      ]
+    },
+    {
+      "name": "造纸机",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 340,
+          "spacing": 8,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "第一步：造纸机",
+          "translations": {
+            "en": "Step One: The Paper Maker"
+          }
+        },
+        {
+          "type": "image",
+          "flow": "content",
+          "w": 68,
+          "h": 68,
+          "sprite": "counterfeit_press:paper_maker",
+          "fit": "fit"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "格子从左到右：电池、模块、水、材料、产出、状态。\n\n水槽放任意液体容器，每版耗 250 mL。材料区只收韧棉纤维，10×6，可以一次囤很多批。状态栏上方选档，机器只做你选的那一档，缺的份数会写成「韧棉纤维 ×6（现有 2）」这种句子。产出区同样是 10×6，纸是 2×2，塞满就停在「加工完成」，腾地方后下一夜交付，不会把纸扔到柜台别处。",
+          "translations": {
+            "en": "Slots, left to right: battery, modules, water, materials, output, status.\n\nAny liquid container goes in the water slot; each sheet drinks 250 mL. The material grid takes only kotton fiber and is 10x6, so you can stock many batches. Pick the tier above the status line. The machine makes only that tier and writes the shortfall as kotton fiber x6 (have 2). The output grid is 10x6. A sheet is 2x2. When it is full the machine waits in Finished and delivers the next night after you clear a space."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "三档纸，纤维一次比一次多。两根韧棉太好种，所以低档也要一把：\n· 粗糙纸——韧棉纤维 ×6，任意水\n· 水印纸——韧棉纤维 ×10，水纯度 ≥70%\n· 特种纸——韧棉纤维 ×18，水纯度 ≥98%（只有它能配出顶级假钞）\n\n水质不够时状态栏写「水质需 ≥70%（当前 xx%）」，换更干净的水，不要继续堆纤维。",
+          "translations": {
+            "en": "Three tiers. Two fibers was too cheap, so even the bottom tier wants a handful:\n- Rough: kotton fiber x6, any water\n- Security: kotton fiber x10, purity >= 70%\n- Polymer: kotton fiber x18, purity >= 98% (the only sheet that can reach top quality)\n\nIf the water is short the status line says purity must be >= 70% (now xx%). Change the water. More fiber will not fix it."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "section",
+          "fontSize": 9.5,
+          "color": "#9c3738",
+          "text": "小提示：1 版纸可印 5 张小面额，或 1 张大面额。产出区塞满后机器会停在加工完成，腾出格子的下一夜才交付。",
+          "translations": {
+            "en": "Tip: 1 sheet prints 5 small notes or 1 large note. A full output grid holds the machine at Finished until the next night after you free a slot."
+          }
+        }
+      ]
+    },
+    {
+      "name": "调墨机",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 340,
+          "spacing": 7,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "第二步：调墨机",
+          "translations": {
+            "en": "Step Two: The Ink Mixer"
+          }
+        },
+        {
+          "type": "image",
+          "flow": "content",
+          "w": 68,
+          "h": 68,
+          "sprite": "counterfeit_press:ink_mixer",
+          "fit": "fit"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "格子：电池、模块、水、金属锭、调色原料、接墨容器、状态。\n\n每批耗水 300 mL，吃 1 块达到纯度的锭，再加这一档要求的梦帽菇，灌出 1000 mL 油墨。原料在开工那一夜一次扣完，容器锁到灌墨为止，中途不用再投。劣质墨默认一晚做完。\n\n接墨看空位，不看瓶子型号。1000 mL 装不进 750 mL 的塑料瓶，用 2000 mL 水桶或更大的容器。装不下就停，并写明要灌多少、还剩多少。",
+          "translations": {
+            "en": "Slots: battery, modules, water, ingots, pigment, ink container, status.\n\nEach batch drinks 300 mL, one ingot that meets the purity, and the dream caps for that tier, then pours 1000 mL. Materials are taken once when the batch starts and the containers stay locked until the ink is poured. Poor ink finishes in one night by default.\n\nThe slot checks free space, not the bottle type. 1000 mL does not fit in a 750 mL bottle; use a 2000 mL bucket or larger. If it does not fit, the machine waits and names both numbers."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "四档油墨（每次产出 1000 mL）：\n· 劣质墨：梦帽菇 ×1，任意水，锭 ≥极低\n· 普通墨：梦帽菇 ×2，水 ≥70%，锭 ≥一般\n· 高级墨：梦帽菇 ×3，水 ≥90%，锭 ≥高\n· 变色墨：中/大号梦帽菇 ×8，水 ≥98%，锭 ≥极高",
+          "translations": {
+            "en": "Four ink tiers (1000 mL per batch):\n- Poor: dream cap x1, any water, ingot >= very low\n- Normal: dream cap x2, water >= 70%, ingot >= fair\n- High: dream cap x3, water >= 90%, ingot >= high\n- Color-shift: med/large dream cap x8, water >= 98%, ingot >= very high"
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "section",
+          "fontSize": 9.5,
+          "color": "#9c3738",
+          "text": "小提示：装过油墨的容器不要倒进水槽——机器会识别出里面的墨并拒绝。",
+          "translations": {
+            "en": "Tip: do not put a container holding ink into the water slot - the machine refuses it."
+          }
+        }
+      ]
+    },
+    {
+      "name": "印钞机",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 22,
+          "w": 268,
+          "h": 330,
+          "spacing": 8,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "第三步：印钞机",
+          "translations": {
+            "en": "Step Three: The Money Printer"
+          }
+        },
+        {
+          "type": "image",
+          "flow": "content",
+          "w": 90,
+          "h": 64,
+          "sprite": "counterfeit_press:money_printer",
+          "fit": "fit"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "放入刻版、纸张与装墨容器。所有刻版均带耐久（每印一批扣 1 点），用尽后可在博士商店重新补货；限定版在博士商店 1% 刷新或由小偷掉落。",
+          "translations": {
+            "en": "Insert a plate, paper, and an ink container. Every plate has durability (-1 per batch) and can be restocked at Dr. Jackson's shop once used up; the Limited plate has 1% shop chance or drops from thieves."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "品质取纸和墨中较差的一方（粗糙最高普通，水印最高高级，特种可出顶级）。纸区 14×16 格，最多放 56 版纸。",
+          "translations": {
+            "en": "Quality is the worse of paper and ink (rough<=normal, security<=high, polymer can reach top). The 14x16 grid holds up to 56 sheets."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "高面额耗纸与耗墨更多（50/100/500/限定800 每批 1/2/1/1 版纸，每张 10/20/100/120 mL）。拖入电子元件或电线（+1 点，Lv1/2/3 需 2/3/4 点）可自动打包成捆/盒/提箱，关闭开关则按散钞出货。",
+          "translations": {
+            "en": "Higher notes cost more paper & ink (50/100/500/Limited $800: 1/2/1/1 sheets/batch; 10/20/100/120 mL/note). Drag electronic parts or wire (+1 each; 2/3/4 pts) to auto-pack bundles, boxes, or cases; turn off for loose notes."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "section",
+          "fontSize": 9.5,
+          "color": "#9c3738",
+          "text": "小提示：品质越高越费工——劣 20 / 普 30 / 高 40 / 顶 70 点。",
+          "translations": {
+            "en": "Tip: better quality takes more work - poor 20 / normal 30 / high 40 / top 70."
+          }
+        }
+      ]
+    },
+    {
+      "name": "打包与售价",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 22,
+          "spacing": 6,
+          "align": "center"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "第四步：打包与售价",
+          "translations": {
+            "en": "Step Four: Packing and Value"
+          }
+        },
+        {
+          "type": "image",
+          "x": 53.0,
+          "y": 62.0,
+          "w": 32.0,
+          "h": 32.0,
+          "sprite": "counterfeit_press:cash_note_100",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 97.0,
+          "y": 62.0,
+          "w": 32.0,
+          "h": 32.0,
+          "sprite": "counterfeit_press:cash_stack_100",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 141.0,
+          "y": 62.0,
+          "w": 32.0,
+          "h": 32.0,
+          "sprite": "counterfeit_press:cash_bundle_100",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 185.0,
+          "y": 62.0,
+          "w": 32.0,
+          "h": 32.0,
+          "sprite": "counterfeit_press:cash_box_100",
+          "fit": "fit"
+        },
+        {
+          "type": "image",
+          "x": 229.0,
+          "y": 62.0,
+          "w": 32.0,
+          "h": 32.0,
+          "sprite": "counterfeit_press:cash_case_100",
+          "fit": "fit"
+        },
+        {
+          "x": 23,
+          "y": 100.0,
+          "w": 268,
+          "h": 18.0,
+          "text": "单张 — 散叠 — 捆 — 盒 — 提箱",
+          "translations": {
+            "en": "Note - stack - bundle - box - case"
+          },
+          "style": "caption",
+          "fontSize": 8.0,
+          "align": "center",
+          "color": "#717171"
+        },
+        {
+          "type": "flow",
+          "id": "contentbody",
+          "x": 23,
+          "y": 120.0,
+          "w": 268,
+          "h": 272.0,
+          "spacing": 9,
+          "align": "left"
+        },
+        {
+          "flow": "contentbody",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "打包机不用电池、不用模块：把散钞或任意包装拖进左边的格子，先在右边选目标档位，再点「打包」。\n\n5 张 → 一捆　　10 张 → 一盒　　50 张 → 一提箱\n\n支持任意档位互转（例如放一提箱进去可以直接转成 10 捆）；每种包装双击打开都是一张张钞票，随时能取出或补进。",
+          "translations": {
+            "en": "The packer needs neither battery nor modules: drop loose notes or any pack into the left grid, pick a target tier, then click Pack.\n\n5 notes -> bundle　　10 notes -> box　　50 notes -> case\n\nAny tier can be repacked into any other tier (e.g. 1 case into 10 bundles); every pack opens as individual notes."
+          }
+        },
+        {
+          "flow": "contentbody",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "包装里的钱是实打实算进售价的：掏空包装后，壳子会立刻掉价。盒和提箱另有溢价，能装箱就别散着卖。\n\n所有假钞（含打包后的）都挂了固定售价特性：不管你客人多喜欢、柜台加成多高，成交价都不会超过票面金额。想赚更多，只有两条路——印更大的面额，或者提高品质。",
+          "translations": {
+            "en": "The cash inside a pack counts toward its price: empty it and the husk loses value at once. Boxes and cases carry a bonus, so pack before you sell.\n\nEvery counterfeit item has a fixed-price feature: no matter how much a customer likes it or how high your counter bonus is, it never sells above face value. To earn more, print larger denominations or raise quality."
+          }
+        }
+      ]
+    },
+    {
+      "name": "灰手套·山姆高",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 340,
+          "spacing": 8,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "黑市销赃：灰手套 · 山姆高",
+          "translations": {
+            "en": "Black Market Buyer: Gray Glove Sam Gao"
+          }
+        },
+        {
+          "type": "image",
+          "flow": "content",
+          "w": 72,
+          "h": 40,
+          "sprite": "counterfeit_press:sam_gao_card",
+          "fit": "fit"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "一、如何联系\n在王尔德人脉里解锁「灰手套 · 山姆高」后，柜台会收到他的名片。双击名片查看号码（8813），用店里的电话拨通后号码会自动记入电话簿。",
+          "translations": {
+            "en": "1. How to reach him\nUnlock Gray Glove Sam Gao in Wilde's network to receive his calling card. Double-click it to view his number (8813), dial it on your store phone, and it saves to your phone book."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "二、上门收货\n电话里选「上门收货」后，他会在第二天开门时第一个进店。山姆高专门收购假钞，普通假钞按 80% 收购，只有限定版按 100% 等值收购；随上门次数和累计交易金额增加，他带的现金会越来越多，约过 4 天冷却后可再次预约。",
+          "translations": {
+            "en": "2. Store visits\nChoose Visit in the phone menu and he will visit first next morning. He pays 80% for regular counterfeit cash and 100% full value for Limited notes. His carry budget grows with visits and total sales (4-day cooldown)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "配方速查",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 28,
+          "w": 268,
+          "h": 344,
+          "spacing": 6,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "text": "配方速查",
+          "translations": {
+            "en": "Recipe Reference"
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "造纸机（每批 1 版，耗水 250 mL）\n· 再生粗糙纸：韧棉纤维 ×6，任意水\n· 防伪水印纸：韧棉纤维 ×10，水 ≥70%\n· 特种防伪纸：韧棉纤维 ×18，水 ≥98%\n\n调墨机（每批灌 1000 mL，耗水 300 mL，要用装得下 1000 mL 的容器）\n· 劣质油墨：梦帽菇 ×1 + 锭 ≥极低\n· 普通油墨：梦帽菇 ×2 + 锭 ≥一般，水 ≥70%\n· 高级油墨：梦帽菇 ×3 + 锭 ≥高，水 ≥90%\n· 变色油墨：中/大号梦帽菇 ×8 + 锭 ≥极高，水 ≥98%",
+          "translations": {
+            "en": "Paper maker (one sheet per batch, 250 mL water)\n- Rough: kotton fiber x6, any water\n- Security: kotton fiber x10, water >= 70%\n- Polymer: kotton fiber x18, water >= 98%\n\nInk mixer (pours 1000 mL, drinks 300 mL; the container must hold 1000 mL)\n- Poor: dream cap x1 + ingot >= very low\n- Normal: dream cap x2 + ingot >= fair, water >= 70%\n- High: dream cap x3 + ingot >= high, water >= 90%\n- Color-shift: med/large dream cap x8 + ingot >= very high, water >= 98%"
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 8.0,
+          "text": "印钞机（纸档只限制品质；面额越高耗墨越多）\n· 小面额（每批 5 张）：50 要 1 版纸 + 10 mL/张；100 要 2 版纸 + 20 mL/张\n· 大面额（每批 1 张）：500 要 1 版纸 + 100 mL；限定(800) 要 1 版纸 + 120 mL\n· 自动打包：捆 5 张 / 盒 10 张 / 提箱 50 张（大面额一箱需大水壶装墨）\n\n打包机不耗电。5 张一捆，10 张一盒，50 张一提箱。高档可以拆回低档，零头变成散钞。",
+          "translations": {
+            "en": "Money printer (paper grade only caps quality; higher notes cost more ink)\n- Small (5/batch): $50 = 1 sheet + 10 mL/note; $100 = 2 sheets + 20 mL/note\n- Large (1/batch): $500 = 1 sheet + 100 mL; Limited($800) = 1 sheet + 120 mL\n- Auto-pack: bundle 5 / box 10 / case 50 (large cases need a 6L water jug)\n\nThe packer uses no power. 5 notes make a bundle, 10 a box, 50 a case. Higher packs can be split."
+          }
+        }
+      ]
+    },
+    {
+      "name": "注意事项",
+      "elements": [
+        {
+          "type": "flow",
+          "id": "content",
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 340,
+          "spacing": 9,
+          "align": "left"
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "header",
+          "fontSize": 13,
+          "align": "center",
+          "color": "#9c3738",
+          "text": "风险与注意事项",
+          "translations": {
+            "en": "Risks and Notes"
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "劣质、普通、高级假钞都算违禁品（违禁等级 1 / 2 / 3），被抓到是要付出代价的。\n\n只有顶级假钞没有违禁标签，可以当正常商品流通。",
+          "translations": {
+            "en": "Poor, normal and high quality notes are contraband (levels 1 / 2 / 3); getting caught has consequences.\n\nOnly top-quality notes carry no contraband tag and can move like normal goods."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "进度可以放心存档：没做完的批次会存在机器身上，断电、存档、关游戏都不会丢。\n\n产出区被塞满时机器停在「加工完成」，等你腾出位置，它不会把成品硬塞进别处，更不会直接销毁。",
+          "translations": {
+            "en": "Progress is save-safe: an unfinished batch lives on the machine, so blackouts, saving and quitting never lose it.\n\nWhen the output grid is full the machine waits in \"finished\" state until you free a slot. It never forces items elsewhere and never destroys the product."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "fontSize": 9.5,
+          "text": "模块栏可以插性能模块（提速）和质量模块（减少返工）。\n质量模块只减少工作量，不会把次品变成好货——品质只由纸和墨决定。",
+          "translations": {
+            "en": "The module bay takes performance modules (faster) and quality modules (less rework).\nQuality modules only cut work volume - they never turn junk into goods. Quality is decided by paper and ink alone."
+          }
+        },
+        {
+          "flow": "content",
+          "w": 268,
+          "autoHeight": true,
+          "style": "caption",
+          "fontSize": 9,
+          "align": "center",
+          "color": "#616161",
+          "text": "祝你印得顺利，也祝你别被逮到。",
+          "translations": {
+            "en": "May your presses run smooth - and may nobody catch you."
+          }
+        }
+      ]
+    }
+  ],
+  "item": {
+    "id": "counterfeit_guide",
+    "name": "地下印钞指南",
+    "nameLoc": "item_guide_name",
+    "description": "从废纸到提箱的假钞作坊手册。",
+    "descriptionLoc": "item_guide_desc",
+    "sprite": "guide_counterfeiter",
+    "value": 60
+  },
+  "locales": [
+    "en"
+  ],
+  "designWidth": 314.0,
+  "designHeight": 402.0
+}

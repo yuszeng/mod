@@ -1,0 +1,254 @@
+# Config panel labels
+cfg_work_speed_base,Base speed (work per day)
+cfg_work_performance_ratio,Performance divisor (higher is weaker)
+cfg_work_quality_work_reduction,Quality module reduces work
+cfg_work_quality_reduction_cap,Max work reduction from quality (%)
+cfg_work_performance_yield_enabled,Performance modules grant bonus yield (no extra inputs)
+cfg_work_performance_per_bonus_v2,Performance % per +100% bonus yield
+cfg_work_performance_yield_cap_pct_v2,Performance yield cap (%, 0 = unlimited)
+cfg_work_paper_rough,Rough paper work
+cfg_work_paper_security,Security paper work
+cfg_work_paper_polymer,Polymer paper work
+cfg_work_ink_poor_v2,Poor ink work
+cfg_work_ink_normal,Normal ink work
+cfg_work_ink_high,High ink work
+cfg_work_ink_color,Color ink work
+cfg_work_print_poor,Poor note work
+cfg_work_print_normal,Normal note work
+cfg_work_print_high,High note work
+cfg_work_print_top,Top note work
+cfg_input_paper_water_ml,Water per sheet (mL)
+cfg_input_ink_water_ml,Water per ink can (mL)
+cfg_input_ink_can_ml_v2,Ink per batch (mL)
+cfg_input_ink_small_note_ml,Ink per small note (mL)
+cfg_input_ink_large_note_ml_v3,Ink per large note (mL)
+cfg_input_sheets_denom_50_v7,Sheets per batch ($50)
+cfg_input_sheets_denom_100_v7,Sheets per batch ($100)
+cfg_input_sheets_denom_500_v7,Sheets per batch ($500)
+cfg_input_sheets_denom_limited_v7,Sheets per batch (Limited)
+cfg_input_ink_denom_50_ml_v7,Ink per note ($50 mL)
+cfg_input_ink_denom_100_ml_v7,Ink per note ($100 mL)
+cfg_input_ink_denom_500_ml_v7,Ink per note ($500 mL)
+cfg_input_ink_denom_limited_ml_v7,Ink per note (Limited mL)
+cfg_input_sheet_uses,Print slots per sheet
+cfg_input_plate_uses_50_v2,$50 plate durability (uses)
+cfg_input_plate_uses_100_v2,$100 plate durability (uses)
+cfg_input_plate_uses_500_v2,$500 plate durability (uses)
+cfg_input_limited_plate_uses_v2,Limited plate durability (uses)
+cfg_input_units_small,Slots per small note
+cfg_input_units_large,Slots per large note
+cfg_price_discount_poor_v2,Poor note discount (% of face)
+cfg_price_discount_normal_v2,Normal note discount (% of face)
+cfg_price_discount_high_v2,High note discount (% of face)
+cfg_price_discount_top,Top note discount (% of face)
+cfg_price_box_bonus_v2,Box bonus (%)
+cfg_price_case_bonus_v2,Case bonus (%)
+cfg_machine_power_paper,Paper maker power (kJ/day)
+cfg_machine_power_ink,Ink mixer power (kJ/day)
+cfg_machine_power_printer,Printer base power (kJ/day)
+cfg_upgrade_points_1,Lv1 auto-staple points required
+cfg_upgrade_points_2,Lv2 auto-box points required
+cfg_upgrade_points_3,Lv3 auto-case points required
+cfg_upgrade_power_1,Lv1 extra power (kJ/day)
+cfg_upgrade_power_2,Lv2 extra power (kJ/day)
+cfg_upgrade_power_3,Lv3 extra power (kJ/day)
+cfg_upgrade_points_common,Common electronic points
+cfg_upgrade_points_rare,Rare electronic points
+cfg_upgrade_shop_unlock_cost,Unlock the underground mint (network)
+cfg_risk_victor_unlock_cost,Victor unlock cost
+cfg_risk_victor_buy_rate_v2,Sam Gao regular buy rate (%)
+cfg_risk_victor_base_budget_v3,Sam Gao base carry budget
+cfg_risk_victor_budget_growth_visit,Sam Gao budget growth per visit
+cfg_risk_victor_budget_growth_sale_pct,Sam Gao budget growth (% of total sales)
+cfg_risk_wanted_per_note,Wanted per contraband note
+cfg_risk_wanted_warn,Wanted warning threshold
+cfg_risk_wanted_stop,Wanted stop threshold
+cfg_risk_limited_drop_rate,Limited plate drop rate (%)
+cfg_recipe_paper_rough_fiber_v2,Rough paper: kotton fiber per batch
+cfg_recipe_paper_security_fiber_v2,Security paper: kotton fiber per batch
+cfg_recipe_paper_polymer_fiber_v2,Polymer paper: kotton fiber per batch
+cfg_recipe_ink_poor_colorant,Poor ink: dream caps per batch
+cfg_recipe_ink_normal_colorant,Normal ink: dream caps per batch
+cfg_recipe_ink_high_colorant,High ink: dream caps per batch
+cfg_recipe_ink_color_colorant_v2,Color ink: dream caps per batch
+
+# Machines
+item_machine_paper_maker_name,Specialty Paper Maker
+item_machine_paper_maker_desc,Presses water and kotton fiber into a sheet. One sheet prints 5 small notes or 1 large note. Amounts per tier are listed below and on the machine note.
+item_machine_ink_mixer_name,Ink Mixer
+item_machine_ink_mixer_desc,Mixes water, metal ingots and colorants into a can of printing ink. Exact materials and amounts per tier are listed below and on the machine note.
+item_machine_money_printer_name,Counterfeit Money Printer
+item_machine_money_printer_desc,Load a plate, paper and ink to print counterfeit notes in batches. One sheet prints 5 small notes or 1 large note; ink costs are listed below and on the machine note.
+item_machine_cash_packer_name,Cash Packer
+item_machine_cash_packer_desc,Packs loose notes into stacks, bundles, boxes and cases with extra value. Note counts per tier are listed below and on the machine note.
+
+# Recipe summaries (shared by machine description and note; amounts come from config)
+recipe_header_paper,Recipe (one sheet per batch; {0} mL water):
+recipe_line_paper,- {0}: {1} ({2})
+recipe_header_ink,Recipe (one {0} mL can per batch; {1} mL water):
+recipe_line_ink,- {0}: {1}; ingot purity >= {2}; {3}
+recipe_header_print,Recipe: plate + sheet + ink container
+recipe_line_print_paper_quality,- Output per batch: {0} small notes / {1} large notes (paper grade only caps quality)
+recipe_line_print_small,- Small: $50 takes {0} sheet(s) + {1} mL/note; $100 takes {2} sheets + {3} mL/note
+recipe_line_print_large,- Large: $500 takes {0} sheets + {1} mL/note; Limited($800) takes {2} sheets + {3} mL/note
+recipe_line_print_quality,- Quality = worse of paper and ink (rough<=normal, security<=high, polymer can reach top)
+recipe_line_print_autopack,- Auto-pack (drag electronic parts or wire, +1 each; 2/3/4 pts for Lv1/2/3):\n  Lv1 Bundle: {0} notes\n  Lv2 Box: {1} notes\n  Lv3 Case: {2} notes (use a 6L water jug for large cases)
+recipe_header_pack,Packing ratios (notes -> item):
+recipe_line_pack,- {0}: {1} notes
+recipe_water_any,water purity: any
+recipe_water_min,water purity >= {0}%
+ingot_purity_5,very low
+ingot_purity_6,low
+ingot_purity_7,fair
+ingot_purity_8,high
+ingot_purity_9,very high
+ingot_purity_10,perfect
+
+# Paper
+item_paper_rough_name,Recycled Rough Paper
+item_paper_rough_desc,Grey recycled pulp with frayed edges. Good for normal notes at best.
+item_paper_security_name,Security Watermark Paper
+item_paper_security_desc,Whitish paper with a security thread. Good for high notes at best.
+item_paper_polymer_name,Polymer Security Paper
+item_paper_polymer_desc,Gold-laminated polymer sheet. The only paper that can reach top notes.
+
+# Plates
+item_plate_name,{0} Denomination Plate
+item_plate_desc,A steel plate stamped with the {0} denomination. Never wears out; one per printer is enough.
+denom_limited,Limited
+item_plate_limited_name,Limited Note Plate
+item_note_limited_name,Limited Note ({0})
+item_pack_stack_limited_name,Limited Note Stack ({0})
+item_pack_bundle_limited_name,Limited Note Bundle ({0})
+item_pack_box_limited_name,Limited Note Box ({0})
+item_pack_case_limited_name,Limited Note Case ({0})
+
+# Ink
+item_ink_poor_name,Poor Ink
+item_ink_poor_desc,Thin grey ink cut with solvent. Only fits rough paper.
+item_ink_normal_name,Normal Ink
+item_ink_normal_desc,Plain black ink, good for volume work on security paper.
+item_ink_high_name,High Ink
+item_ink_high_desc,Fine dark ink. Pairs with security paper for high notes.
+item_ink_color_name,Color-Shifting Ink
+item_ink_color_desc,Shifts colour with the viewing angle. Only polymer paper can hold it.
+
+# Notes
+quality_poor,Poor
+quality_normal,Normal
+quality_high,High
+quality_top,Top
+item_note_name,{0} Counterfeit Note ({1})
+item_note_desc,A fake note stamped with the Ducal Reserve seal. Quality: {0}.
+
+# Machine window / status
+liquid_ink,Ink
+liquid_ink_poor,Poor Ink
+liquid_ink_normal,Normal Ink
+liquid_ink_high,High Ink
+liquid_ink_color,Color-Shifting Ink
+mech_label_module,Modules
+mech_label_water,Water
+mech_label_material,Materials
+mech_label_ingot,Ingot
+mech_label_pigment,Colorants
+mech_label_plate,Plate
+mech_label_paper,Paper
+mech_label_ink,Ink
+mech_label_output,Output
+mech_label_ink_output,Ink container
+mech_label_status,Status
+mech_label_autopack,Pack
+status_paper_need,Not enough paper: needs {2} sheets ({1} now)
+status_pack_need,Not enough paper: a {1} needs {3} sheets ({2} now)
+status_pack_over_grid,{0} needs {1} sheets (grid max {2})\nPrint loose/bundle/box first, then pack in Cash Packer
+sam_gao_phone_bye,That's all. Call when you have stock.
+sam_gao_phone_hangup,Hang up
+status_waiting_water_material,Waiting for water and materials
+status_waiting_ink,Waiting for water, ingot, colorants and an empty liquid container
+status_waiting_print,Waiting for plate, paper and ink
+status_waiting_inputs,Waiting: {0}
+status_waiting_output,Done - output area is full, clear it to start a new batch
+status_waiting_battery,Waiting for a battery (the machine cannot run without one)
+status_preview,Output: {0} ({1} days)
+status_preview_batch,Tonight: {0} x{1} (over {2} days)
+status_preview_ink,Tonight: {0} {1} mL (over {2} days)
+status_water_purity,Water purity {0}%
+status_need_purity,Water purity must be >= {0}% (now {1}%)
+status_need_ingot,Ingot purity must be >= {0} (now {1})
+status_need_count,{0} x{1} (have {2})
+status_need_units,{0} (needs {1} slots, have {2})
+status_perf_yield,Performance yield: +{0}% (no extra inputs)
+status_perf_yield_ml,Performance yield: +{0}% ({1} mL total)
+status_need_ml,{0} needs {1} mL (have {2} mL)
+status_ink_need_container,Put in a container to catch the ink
+status_ink_container_small,This batch needs {0} mL free, the container has {1} mL. Swap it
+status_ink_short,Not enough ink: need {0} mL, container has {1} mL. Swap it
+status_working,Working {0}/{1}
+status_output_full,Done - clear the output slot to release the batch
+
+# Product tier selector (the machine only makes the chosen tier; the status line lists what is missing)
+paper_target_rough,Rough paper
+paper_target_security,Security paper
+paper_target_polymer,Polymer paper
+ink_target_poor,Poor ink
+ink_target_normal,Normal ink
+ink_target_high,High ink
+ink_target_color,Colour ink
+
+
+# Packaging
+item_pack_stack_name,{0} Counterfeit Stack ({1})
+item_pack_bundle_name,{0} Counterfeit Bundle ({1})
+item_pack_box_name,{0} Counterfeit Box ({1})
+item_pack_case_name,{0} Counterfeit Case ({1})
+item_pack_desc,{0} counterfeit notes packed together. Quality: {1}.
+mech_label_pack,Cash
+button_pack,Pack
+button_pack_desc,Packs only the selected tier; loose notes can be packed straight into any tier.
+pack_target_note,Loose
+pack_target_stack,Stack
+pack_target_bundle,Bundle
+pack_target_box,Box
+pack_target_case,Case
+status_pack_nothing,No notes in the grid can be packed into the selected tier
+status_pack_already_target,Target "{0}": every pack in the grid is already this tier or higher - nothing to pack
+status_pack_ignore_higher,Packs at "{0}" or higher are never unpacked
+status_pack_preview,Next: {0} x{1} (counted {2} notes)
+status_pack_preview_more,Next: {0} and more - {1} total in {2} groups (counted {3} notes)
+status_pack_short,Need {0} more notes for one {1} (counted {2} / {3})
+status_pack_short_shell,One pack holds only {0}/{1} notes - counted {2} / {3}; top it up to make one {4}
+status_pack_split,Counted {0} notes but they differ in denomination or quality - each kind needs {1} notes for one {2}
+mech_note_paper_name,Instructions: Specialized Paper Maker
+mech_note_ink_name,Instructions: Ink Mixer
+mech_note_printer_name,Instructions: Money Printer
+mech_note_packer_name,Instructions: Cash Packer
+mech_note_paper,Usage:\n1. Battery in the power slot\n2. Any liquid container in the water slot (pure water is best)\n3. The material grid holds several batches\n4. Pick the sheet tier above the status line (rough / security / polymer)\n5. Advances each night and delivers a sheet when done\nThe machine only makes the tier you picked; the status line lists what is missing\nFiber = kotton fiber (from hydroponic kotton); higher tiers simply need more\nSee The Underground Minting Guide
+mech_note_ink,Usage:\n1. Battery in the power slot\n2. Liquid container in the water slot (water per batch is in the recipe below)\n3. Measured ingots in the ingot grid\n4. Pigment grid accepts medium or large dream caps (no small)\n5. Any liquid container can catch the ink. The batch starts only if it fits; otherwise swap the container\n6. Pick the tier above the status line; performance modules boost ink output with no extra inputs\nA turbo booster advances one night during the day as in vanilla. Inputs stay locked until it finishes
+mech_note_printer,Usage:\n1. Insert a plate (regular never wears; limited has durability)\n2. Paper grid (12x14, up to 42 sheets)\n3. Ink slot takes a container that already holds ink. If it is short of this batch, the printer waits and asks you to swap it\n4. Drag electronic parts or wire to unlock auto-pack (see recipe below)\n5. Only counterfeit notes come out\nSee The Underground Minting Guide
+mech_note_packer,Usage:\n1. Drag notes into the left grid (loose notes or any pack, including unpacking higher tiers)\n2. Pick the target tier with the radio buttons\n3. Each click of Pack makes only that tier\n4. Every pack opens as individual notes\nBoxes and cases sell for a bonus\nSee The Underground Minting Guide
+item_guide_name,The Underground Minting Guide
+item_guide_desc,The counterfeit workshop handbook: how all four machines work and what the mod changes.
+# Wilde network (mod entries)
+network_upgrade_group_title,Underground Minting
+network_upgrade_shop_title,Unlock the Underground Mint
+network_upgrade_shop_desc,Wilde introduces you to Dr. Jackson's back channel: only after this does his counter start stocking the specialty paper maker, ink mixer, money printer, cash packer and the denomination plates. Without this, none of it ever shows up for sale.
+network_upgrade_victor_title,Underground Minting Broker
+network_upgrade_victor_desc,Get introduced to Sam Gao through Wilde: he comes by regularly to buy counterfeit notes, in bulk and in any denomination. He pays 85% of base value, so you skip haggling at the counter.
+# Sam Gao NPC & Phone Dialogs
+sam_gao_name,Gray Glove - Sam Gao
+sam_gao_first_meet,Wilde said you have freshly printed paper. Relax, call me Sam Gao. I only care about quality, not where it came from.
+sam_gao_first_deal,Clean work, much better than the junk on the street. Call 8813 next time you have stock.
+item_sam_card_name,Gray Glove's Card
+item_sam_card_flavor,8813 is written on the back. Double-click to add it to the phone book.
+sam_gao_visit_normal,Good to see you again. How much stock did you prepare today?
+sam_gao_visit_tense,Patrols have been tight lately. I have to trim the offer since I am taking the heat.
+sam_gao_visit_deal,Pleasure doing business. I will take the goods; keep your books clean.
+sam_gao_visit_empty,Do not waste my time if you have nothing ready. Call when you do.
+sam_gao_phone_greet,Yeah? Sam Gao speaking. Looking to move some paper?
+sam_gao_phone_call_visit,Alright, I will stop by first thing tomorrow. Have the goods ready.
+sam_gao_phone_cooldown,Heat is still on. Call me again in {0} days.
+sam_gao_phone_pending,We already agreed on tomorrow morning. Just have the stock ready.
+sam_gao_phone_check_wanted,Heat is manageable for now (Wanted: {0}%). Just do not push too much at once.
+sam_gao_phone_bribe,Smart move. I will pass this along to the right people and cool things down.
+sam_gao_phone_refuse,Too much heat around your shop right now. I am lying low for a few days unless you pay to cool it down.
